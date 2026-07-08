@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>What's in My Fridge?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="main-header">
+            <div class="header-branding">
+                <h1>What's in My Fridge?</h1>
+                <p class="subtitle">Search, select, and uncover smart recipes with what you have.</p>
+            </div>
+            <div class="header-controls">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">🌙</button>
+            </div>
+        </header>
+
+        <section class="toolbar">
+            <div class="search-wrapper">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="ingredient-search" placeholder="Type to filter ingredients...">
+            </div>
+            <div class="action-buttons">
+                <button id="find-recipes-btn" class="primary-btn">Generate Recipes</button>
+                <button id="clear-btn" class="secondary-btn">Clear (<span id="count-badge">0</span>)</button>
+            </div>
+        </section>
+
+        <main class="main-layout">
+            <aside class="ingredients-panel">
+                <div class="panel-header">
+                    <h2>Select Ingredients</h2>
+                </div>
+                
+                <div id="ingredients-grid" class="categories-container">
+                    <div class="category-card" data-category="proteins">
+                        <h3>Proteins</h3>
+                        <div class="chip-group">
+                            <label class="chip"><input type="checkbox" value="Eggs"> <span>Eggs</span></label>
+                            <label class="chip"><input type="checkbox" value="Chicken"> <span>Chicken</span></label>
+                            <label class="chip"><input type="checkbox" value="Beef"> <span>Beef</span></label>
+                            <label class="chip"><input type="checkbox" value="Shrimp"> <span>Shrimp</span></label>
+                            <label class="chip"><input type="checkbox" value="Tofu"> <span>Tofu</span></label>
+                            <label class="chip"><input type="checkbox" value="Bacon"> <span>Bacon</span></label>
+                        </div>
+                    </div>
+
+                    <div class="category-card" data-category="veggies">
+                        <h3>Veggies & Produce</h3>
+                        <div class="chip-group">
+                            <label class="chip"><input type="checkbox" value="Tomatoes"> <span>Tomatoes</span></label>
+                            <label class="chip"><input type="checkbox" value="Onions"> <span>Onions</span></label>
+                            <label class="chip"><input type="checkbox" value="Garlic"> <span>Garlic</span></label>
+                            <label class="chip"><input type="checkbox" value="Spinach"> <span>Spinach</span></label>
+                            <label class="chip"><input type="checkbox" value="Broccoli"> <span>Broccoli</span></label>
+                            <label class="chip"><input type="checkbox" value="Bell Peppers"> <span>Bell Peppers</span></label>
+                            <label class="chip"><input type="checkbox" value="Potatoes"> <span>Potatoes</span></label>
+                            <label class="chip"><input type="checkbox" value="Mushrooms"> <span>Mushrooms</span></label>
+                        </div>
+                    </div>
+
+                    <div class="category-card" data-category="pantry">
+                        <h3>Grains & Pantry</h3>
+                        <div class="chip-group">
+                            <label class="chip"><input type="checkbox" value="Flour"> <span>Flour</span></label>
+                            <label class="chip"><input type="checkbox" value="Rice"> <span>Rice</span></label>
+                            <label class="chip"><input type="checkbox" value="Pasta"> <span>Pasta</span></label>
+                            <label class="chip"><input type="checkbox" value="Bread"> <span>Bread</span></label>
+                            <label class="chip"><input type="checkbox" value="Oats"> <span>Oats</span></label>
+                            <label class="chip"><input type="checkbox" value="Tortillas"> <span>Tortillas</span></label>
+                        </div>
+                    </div>
+
+                    <div class="category-card" data-category="dairy">
+                        <h3>Dairy & Baking</h3>
+                        <div class="chip-group">
+                            <label class="chip"><input type="checkbox" value="Milk"> <span>Milk</span></label>
+                            <label class="chip"><input type="checkbox" value="Butter"> <span>Butter</span></label>
+                            <label class="chip"><input type="checkbox" value="Cheese"> <span>Cheese</span></label>
+                            <label class="chip"><input type="checkbox" value="Cream"> <span>Cream</span></label>
+                        </div>
+                    </div>
+
+                    <div class="category-card" data-category="sauces">
+                        <h3>Sauces & Condiments</h3>
+                        <div class="chip-group">
+                            <label class="chip"><input type="checkbox" value="Olive Oil"> <span>Olive Oil</span></label>
+                            <label class="chip"><input type="checkbox" value="Soy Sauce"> <span>Soy Sauce</span></label>
+                            <label class="chip"><input type="checkbox" value="Honey"> <span>Honey</span></label>
+                            <label class="chip"><input type="checkbox" value="Hot Sauce"> <span>Hot Sauce</span></label>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <section class="results-panel">
+                <div class="results-filter-tabs">
+                    <button class="tab-btn active" data-filter="all">All Matches</button>
+                    <button class="tab-btn" data-filter="strict">Ready to Cook</button>
+                    <button class="tab-btn" data-filter="missing1">Missing 1 Item</button>
+                    <button class="tab-btn" data-filter="favorites">Favorites (❤️)</button>
+                </div>
+
+                <div id="results-display" class="cards-feed">
+                    <div class="initial-state-msg">
+                        <span class="big-icon">🍲</span>
+                        <p>Your workspace is ready. Check ingredients or type in the search bar above, then click <strong>Generate Recipes</strong>.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    
+    <div id="toast-container" class="toast-container"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
