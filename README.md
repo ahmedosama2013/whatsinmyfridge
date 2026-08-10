@@ -1,17 +1,15 @@
-🍲 What's in My Fridge?
-What's in My Fridge? is a responsive, interactive recipe generator web application built to help users discover meals based on ingredients they already have at home.
+🍳 What's in My Fridge?
+
+What's in My Fridge? is a lightweight, responsive recipe finder web application designed to help users minimize food waste and answer the classic question: "What can I make with what I have?"
 
 ✨ Features
-Ingredient Selection & Search: Browse categorized ingredients (proteins, veggies, pantry items, dairy, sauces) or use the dynamic live filter to quickly find specific items.
 
-Smart Recipe Matcher: Generates matched recipes automatically, categorizing them into ready-to-cook options or listing exactly which items are missing.
-
-Filtering & Tabs: Easily filter your view by exact matches ("Ready to Cook"), recipes missing only 1 ingredient, or your saved favorite recipes.
-
-Favorites System: Save your go-to dishes locally for fast reference anytime.
-
-Clipboard Utility: Easily copy complete recipe steps, ingredients, and cook times to your clipboard.
-
-Theme & UI: Full dark and light mode support with responsive layout tuning for desktop, tablet, and mobile browsers.
+Interactive Ingredient Picker: Browse categorized ingredients (Proteins, Veggies, Pantry, Dairy, Sauces) with quick-select touch chips.
+Instant Text Search Filter: Quickly search and filter through available ingredients in real-time.
+Ready to Cook: Displays recipes matching 100% of your selected ingredients.
+Missing Items: Filters recipes where you only need 1 or 2 additional ingredients.
+Favorites System: Save your favorite recipes locally to easily find them again anytime.
+One-Click Recipe Copying: Copy complete recipe steps, timing, and ingredient lists directly to your clipboard.
+Theme & UI: Supports light and dark mode toggling with a sleek modern design.
 
 Made By : ahmedosama2013b@gmail.com
